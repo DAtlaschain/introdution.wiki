@@ -1,2 +1,2 @@
-email:support@datlas.org
-website:DAtlas.org
+Email:support@datlas.org
+Website:DAtlas.org
