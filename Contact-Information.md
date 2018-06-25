@@ -1,2 +1,2 @@
 Email:support@datlas.org
-Website:hrrp://DAtlas.org
+Website:http://DAtlas.org
